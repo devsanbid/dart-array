@@ -33,7 +33,7 @@ void main() {
   Student st1 = Student(marks: 68);
   st1.setMarks = 78;
 
-  st1.setMarks = 232; // Invalid
+  st1.setMarks = 232;
 
   print(st1.getMarks);
   
